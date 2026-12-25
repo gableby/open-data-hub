@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gableby.github.io/open-data-hub/sitemap.xml
